@@ -10,8 +10,7 @@ The model is trained using real-world water quality data and deployed using **St
 
 ## 🚀 Live Demo
 
-🔗 *Add your deployed Streamlit link here*
-Example: https://water-potability-app-enfzib55ofxuah726rzf8j.streamlit.app/
+https://water-potability-app-enfzib55ofxuah726rzf8j.streamlit.app/
 
 ---
 
